@@ -1,4 +1,4 @@
-**Sebastian Enterprises**  
+**SEBASTIAN ENTERPRISES**  
 **Ernest Allen Buffington**  
 _1071 Emerald Dr._  
 _Brandon, Florida 33511_  
