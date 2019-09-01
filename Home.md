@@ -1,3 +1,3 @@
-Welcome to the **PHP-Nuke Titanium** wiki!
+Welcome to the **PHP-Nuke Titanium v3.0.0** wiki!
 
 Choose one of the links to your right to find out more about **PHP-Nuke Titanium**...
