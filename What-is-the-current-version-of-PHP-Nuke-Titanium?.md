@@ -1,1 +1,1 @@
-**PHP-Nuke Titanium** _is at version 1.0.1z_
+# **PHP-Nuke Titanium** _is at version 3.0.0b_
