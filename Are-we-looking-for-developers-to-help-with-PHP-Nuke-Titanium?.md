@@ -2,6 +2,6 @@ Yes, we would like the community to get involved but we would like to create a s
 
 You could make as much as 10 thousand dollars a month up to 50 thousand dollars a month after the network is up and running strong.
 
-**The 86it Developers Network** both generate advertising money that will be split among network developers, programmers, and advertising campaign representatives after network expenses are paid.
+**The 86it Developers Network** will generate advertising money that will be split among network developers, programmers, and advertising campaign representatives after network expenses are paid.
 
  
